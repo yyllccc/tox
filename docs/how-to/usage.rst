@@ -1240,6 +1240,9 @@ tox works well in continuous integration systems. We recommend installing tox vi
 for significantly faster setup times. Adding :pypi:`tox-uv` also replaces pip with uv inside tox environments, speeding
 up dependency installation.
 
+For a comprehensive guide covering tox-gh integration, build caching, coverage reporting with Codecov, and failure
+notifications, see :doc:`ci-cd`.
+
 **GitHub Actions**:
 
 .. code-block:: yaml
