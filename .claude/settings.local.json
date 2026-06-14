@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "Bash(command -v sphinx-build)",
+      "Bash(python -c \"import sphinx, sys; print\\(''''sphinx'''', sphinx.__version__\\)\")"
+    ]
+  }
+}

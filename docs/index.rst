@@ -60,6 +60,7 @@ tox is a generic virtual environment management and test command line tool you c
 
 - :doc:`how-to/install` — Install tox on your system
 - :doc:`how-to/usage` — Common tasks and workflows with tox
+- :doc:`how-to/ci` — Integrate tox into CI/CD pipelines (matrices, caching, coverage, notifications)
 
 **Reference** - Technical information
 
@@ -96,6 +97,7 @@ Learn more about tox from maintainer presentations:
 
     how-to/install
     how-to/usage
+    how-to/ci
 
 .. toctree::
     :hidden:

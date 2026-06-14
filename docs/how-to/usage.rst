@@ -1240,6 +1240,11 @@ tox works well in continuous integration systems. We recommend installing tox vi
 for significantly faster setup times. Adding :pypi:`tox-uv` also replaces pip with uv inside tox environments, speeding
 up dependency installation.
 
+.. seealso::
+
+   This section covers the essentials. For multi-environment matrices with :pypi:`tox-gh`, ``.tox`` caching, coverage
+   upload to Codecov, failure notifications, and complete copy-pasteable workflow files, see :ref:`howto-cicd`.
+
 **GitHub Actions**:
 
 .. code-block:: yaml
